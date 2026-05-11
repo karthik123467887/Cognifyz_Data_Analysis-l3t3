@@ -1,0 +1,18 @@
+# Level 3 - Task 3 : Price Range vs Online Delivery and Table Booking
+
+## Objective
+Analyze the relationship between restaurant price range and the availability of online delivery and table booking services.
+
+## Tasks Performed
+- Compared price ranges with online delivery availability.
+- Compared price ranges with table booking availability.
+- Created visualizations to identify trends and patterns.
+- Analyzed whether higher-priced restaurants are more likely to offer these services.
+
+## Libraries Used
+- Pandas
+- Matplotlib
+- Seaborn
+
+## Conclusion
+This analysis provides insights into how restaurant pricing influences additional customer services like online delivery and table booking.
